@@ -1,5 +1,7 @@
 # NEED – Passos de Dança
 
+> **Migrado** para https://github.com/viniciusmedvet/NEED-Escola-de-dan-a (a partir da v0.4.2). Esta pasta fica como backup do histórico até a v0.4.1.
+
 App (PWA) da **Nadia Essada Escola de Dança** (Londrina/PR) para consulta de passos de **Balé Clássico, Jazz e Dança Contemporânea** pelo nome, com **demonstração animada do professor da modalidade** (gerada no aparelho, gratuita e offline), explicação didática por fases e legenda sincronizada com o movimento. O app não mostra vídeos do YouTube: os vídeos servem só como **gabarito interno** para conferir as animações.
 
 ## Rodar
